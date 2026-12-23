@@ -88,15 +88,20 @@ Computer Science student building thoughtful software where **software engineeri
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=simar0911&bg_color=0b0f1f&color=ffffff&line=ff7a59&point=5eead4&area=true&hide_border=true" alt="Recent contribution activity" width="100%" />
 
-<br /><br />
-
-<img src="https://ghchart.rshah.org/FF7A59/simar0911" alt="Contribution calendar" width="100%" />
-
 </div>
 
 ## `~/` certification
 
 **Generative AI — IBM**
+
+## `~/` contact
+
+| | |
+|:--|:--|
+| Email | [simarkaur.0907@gmail.com](mailto:simarkaur.0907@gmail.com) |
+| LinkedIn | [linkedin.com/in/simarkaur0911](https://www.linkedin.com/in/simarkaur0911/) |
+| GitHub | [github.com/simar0911](https://github.com/simar0911) |
+| Codeforces | [codeforces.com/profile/Simarkaur](https://codeforces.com/profile/Simarkaur) |
 
 ---
 
