@@ -2,92 +2,104 @@
 
 <img src="assets/simar-terminal.svg" alt="Simar Kaur — Software Development and AI" width="100%" />
 
-<br />
+<br /><br />
 
-<a href="https://www.linkedin.com/in/simarkaur0911/">LINKEDIN</a>
-&nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="mailto:simarkaur.0907@gmail.com">EMAIL</a>
-&nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="https://codeforces.com/profile/Simarkaur">CODEFORCES</a>
+<a href="https://www.linkedin.com/in/simarkaur0911/"><img src="https://img.shields.io/badge/LinkedIn-FF7A59?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:simarkaur.0907@gmail.com"><img src="https://img.shields.io/badge/Email-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://codeforces.com/profile/Simarkaur"><img src="https://img.shields.io/badge/Codeforces-FF7A59?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://github.com/simar0911/leetcode"><img src="https://img.shields.io/badge/LeetCode-FF7A59?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solutions" /></a>
 
 </div>
 
 <br />
 
-## PROFILE
+## `~/` profile
 
-Computer Science student interested in building thoughtful software and exploring the intersection of **software engineering, AI/ML, and Generative AI**.
+Computer Science student building thoughtful software where **software engineering, AI/ML and Generative AI** meet. I learn by building, enjoy understanding how systems work end to end, and aim to turn technical ideas into practical applications.
 
-I learn by building, enjoy understanding how systems work end to end, and aim to turn technical ideas into practical applications.
+## `~/` tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,java,python,js,react,fastapi&theme=dark" alt="AWS, Java, Python, JavaScript, React, FastAPI" />
+</div>
 
 <br />
 
-## SELECTED WORK
+| Area | Technologies |
+|:--|:--|
+| Cloud | AWS (currently learning) |
+| Languages | Java · Python · JavaScript |
+| Web & APIs | React · FastAPI |
+| Data | SQL · DBMS |
+| Interests | Software Engineering · AI/ML · Generative AI |
+
+## `~/` selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/simar0911/AppSentinel">AppSentinel</a></strong>
+      <h3><a href="https://github.com/simar0911/AppSentinel">AppSentinel</a></h3>
+      AI-assisted application monitoring focused on log analysis, issue identification and root-cause insights.
       <br /><br />
-      An AI-assisted application monitoring project focused on log analysis, issue identification, and root-cause insights.
-      <br /><br />
-      <sub>PYTHON &nbsp;·&nbsp; AWS LAMBDA &nbsp;·&nbsp; AI-ASSISTED ANALYSIS</sub>
+      <sub><code>AWS Lambda</code> <code>Python</code> <code>AI analysis</code></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/simar0911/RouteCast">RouteCast</a></strong>
+      <h3><a href="https://github.com/simar0911/RouteCast">RouteCast</a></h3>
+      Delivery ETA and delay prediction, exploring how data can make delivery estimates more useful.
       <br /><br />
-      A delivery ETA and delay-prediction project exploring how data can help make delivery estimates more useful.
-      <br /><br />
-      <sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; REACT</sub>
+      <sub><code>Python</code> <code>FastAPI</code> <code>React</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/simar0911/Portfolio_SimarKaur">Personal Portfolio</a></strong>
+      <h3><a href="https://github.com/simar0911/Portfolio_SimarKaur">Portfolio</a></h3>
+      A personal website bringing together my work, interests and developer profile.
       <br /><br />
-      A personal website bringing together my work, interests, and developer profile.
-      <br /><br />
-      <sub>WEB DEVELOPMENT</sub>
+      <sub><code>Web development</code></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/simar0911/leetcode">Problem Solving</a></strong>
+      <h3><a href="https://github.com/simar0911/leetcode">Problem Solving</a></h3>
+      Java practice to strengthen programming fundamentals and algorithmic thinking.
       <br /><br />
-      Java practice focused on strengthening programming fundamentals and algorithmic thinking.
+      <sub><code>Java</code> <code>DSA</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/simar0911/codeforces">Codeforces</a></h3>
+      Competitive programming practice in Java.
       <br /><br />
-      <sub>JAVA &nbsp;·&nbsp; DATA STRUCTURES &nbsp;·&nbsp; ALGORITHMS</sub>
+      <sub><code>Java</code> <code>Competitive programming</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/simar0911?tab=repositories">More on GitHub</a></h3>
+      Browse all my repositories.
     </td>
   </tr>
 </table>
 
-<br />
-
-## TECHNICAL TOOLKIT
-
-| Area | Technologies |
-|:--|:--|
-| Languages | Java · Python · JavaScript |
-| Web & APIs | React · FastAPI |
-| Data | SQL · DBMS |
-| Cloud | AWS — currently learning |
-| Areas of interest | Software Engineering · AI/ML · Generative AI |
-
-<br />
-
-## CERTIFICATION
-
-**IBM — Generative AI**
-
-<br />
-
-## ELSEWHERE
-
-- [GitHub](https://github.com/simar0911)
-- [LinkedIn](https://www.linkedin.com/in/simarkaur0911/)
-- [Codeforces](https://codeforces.com/profile/Simarkaur)
-- [Email](mailto:simarkaur.0907@gmail.com)
-
-<br />
+## `~/` contributions
 
 <div align="center">
-  <sub>CURIOUS BY DESIGN. BUILDING WITH INTENTION.</sub>
+
+<img src="https://streak-stats.demolab.com?user=simar0911&hide_border=true&background=0B0F1F&ring=FF7A59&fire=FF7A59&currStreakLabel=5EEAD4&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B95C9" alt="GitHub contribution streak" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=simar0911&bg_color=0b0f1f&color=ffffff&line=ff7a59&point=5eead4&area=true&hide_border=true" alt="Recent contribution activity" width="100%" />
+
+<br /><br />
+
+<img src="https://ghchart.rshah.org/FF7A59/simar0911" alt="Contribution calendar" width="100%" />
+
+</div>
+
+## `~/` certification
+
+**Generative AI — IBM**
+
+---
+
+<div align="center">
+  <sub>Curious by design. Building with intention.</sub>
 </div>
