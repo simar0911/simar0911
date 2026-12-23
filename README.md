@@ -21,8 +21,6 @@
 - 🚀 Building real-world projects and continuously improving my skills.
 - 🎯 Preparing for software engineering and AI/ML opportunities.
 
-### 🛠️ Tech Stack
-
 
 ### 🛠️ Tech Stack
 
@@ -71,6 +69,18 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=simar0911&show_icons=true&theme=tokyonight" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simar0911&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=simar0911&theme=tokyonight&hide_border=true" alt="GitHub Streak Statistics"/>
+</p>
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=simar0911&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 </p>
 
 ### 🤝 Connect With Me
