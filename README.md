@@ -66,7 +66,7 @@ Computer Science student building thoughtful software where **software engineeri
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/simar0911/codeforces">Codeforces</a></h3>
+      <h3><a href="https://codeforces.com/profile/simar09">Codeforces</a></h3>
       Competitive programming practice in Java.
       <br /><br />
       <sub><code>Java</code> <code>Competitive programming</code></sub>
