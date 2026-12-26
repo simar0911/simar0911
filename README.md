@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/simarkaur0911/"><img src="https://img.shields.io/badge/LinkedIn-FF7A59?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:simarkaur.0907@gmail.com"><img src="https://img.shields.io/badge/Email-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://codeforces.com/profile/Simarkaur"><img src="https://img.shields.io/badge/Codeforces-FF7A59?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://codeforces.com/profile/simar09"><img src="https://img.shields.io/badge/Codeforces-FF7A59?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 <a href="https://github.com/simar0911/leetcode"><img src="https://img.shields.io/badge/LeetCode-FF7A59?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solutions" /></a>
 
 </div>
@@ -101,7 +101,7 @@ Computer Science student building thoughtful software where **software engineeri
 | Email | [simarkaur.0907@gmail.com](mailto:simarkaur.0907@gmail.com) |
 | LinkedIn | [linkedin.com/in/simarkaur0911](https://www.linkedin.com/in/simarkaur0911/) |
 | GitHub | [github.com/simar0911](https://github.com/simar0911) |
-| Codeforces | [codeforces.com/profile/Simarkaur](https://codeforces.com/profile/Simarkaur) |
+| Codeforces | [codeforces.com/profile/simar09](https://codeforces.com/profile/simar09) |
 
 ---
 
